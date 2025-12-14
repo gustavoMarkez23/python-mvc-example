@@ -7,7 +7,6 @@ class PeopleTable(Base):
   id = Column(BIGINT, primary_key=True)
   first_name = Column(String, nullable=False)
   last_name = Column(String, nullable=False)
-  id = Column(BIGINT, nullable=False)
   pet_id = Column(BIGINT, ForeignKey("pets.id"))
 
   def __repr__(self):
