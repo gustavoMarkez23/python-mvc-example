@@ -1,8 +1,9 @@
 from typing import Dict, List
 from src.models.sqlite.interfaces.pets_repository import ListPetsRepository
 from src.models.sqlite.entities.pets import PetsTable
+from src.controllers.interfaces.pet_lister_controller import PetListerControllerInterface
 
-class PetListerController:
+class PetListerController(PetListerControllerInterface):
   def __init__(self, repository: ListPetsRepository):
     self.__repository = repository
 
